@@ -32,6 +32,7 @@ site:
       key: section-3
       title: Linux Fundamentals (OverTheWire Bandit)
       path: linux-fundamentals-overthewire-bandit
+      description: ""
       children:
         - type: space
           key: space-3
